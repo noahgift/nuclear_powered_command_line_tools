@@ -21,8 +21,6 @@ Techniques used:
 ![mandelbrot](https://user-images.githubusercontent.com/58792/47740395-f31d6480-dc34-11e8-9695-756bdb68d3ab.png)
 
 
-![Pragmatic AI Labs](https://paiml.com/images/logo_with_slogan_white_background.png)
-
 These cli tools, notebooks and tutorials were produced by [Pragmatic AI Labs](https://paiml.com/).  You can continue learning about these topics by:
 
 *   Buying a copy of [Pragmatic AI: An Introduction to Cloud-Based Machine Learning](http://www.informit.com/store/pragmatic-ai-an-introduction-to-cloud-based-machine-9780134863863)
